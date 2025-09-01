@@ -1,4 +1,4 @@
-# Hekko World
+# Hello World
 Welcome to the **ubiquitous-umbrella** wiki!
 
 ## Our Ubiquitous Umbrella Site
